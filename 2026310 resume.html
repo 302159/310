@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>個人履歷 - 溫心芸</title>
+
+<style>
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    margin:0;
+    background:#f5f5f5;
+}
+
+.container{
+    width:900px;
+    margin:auto;
+    background:white;
+    padding:30px;
+}
+
+header{
+    display:flex;
+    align-items:center;
+    border-bottom:2px solid #ddd;
+    padding-bottom:20px;
+}
+
+.photo{
+    width:120px;
+    height:120px;
+    border-radius:50%;
+    object-fit:cover;
+    margin-right:20px;
+}
+
+.name{
+    font-size:28px;
+    font-weight:bold;
+}
+
+.info{
+    color:#555;
+}
+
+section{
+    margin-top:25px;
+}
+
+h2{
+    border-left:5px solid #444;
+    padding-left:10px;
+}
+
+.skill-bar{
+    background:#ddd;
+    border-radius:20px;
+    overflow:hidden;
+    margin:5px 0 15px 0;
+}
+
+.skill-level{
+    height:15px;
+    background:#4CAF50;
+    width:0;
+}
+
+button{
+    margin-top:20px;
+    padding:10px 20px;
+    border:none;
+    background:#333;
+    color:white;
+    cursor:pointer;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<header>
+<img src="images/yourphoto.jpg" class="photo">
+
+<div>
+<div class="name">溫心芸</div>
+<div class="info">
+亞洲大學 室內設計系<br>
+學號：114055011<br>
+Email：114055011@live.asia.edu.tw
+</div>
+</div>
+</header>
+
+
+<section>
+<h2>關於我</h2>
+<p>
+我是亞洲大學室內設計系學生，對空間設計、室內規劃與模型製作有高度興趣，
+目前持續學習空間設計、平面配置與設計思考，希望未來能在室內設計相關領域發展。
+</p>
+</section>
+
+
+<section>
+<h2>技能</h2>
+
+<p>AutoCAD</p>
+<div class="skill-bar">
+<div class="skill-level" data-level="80"></div>
+</div>
+
+<p>SketchUp</p>
+<div class="skill-bar">
+<div class="skill-level" data-level="70"></div>
+</div>
+
+<p>Photoshop</p>
+<div class="skill-bar">
+<div class="skill-level" data-level="65"></div>
+</div>
+
+<p>模型製作</p>
+<div class="skill-bar">
+<div class="skill-level" data-level="85"></div>
+</div>
+
+</section>
+
+
+<section>
+<h2>作品 / 作業經驗</h2>
+<ul>
+<li>咖啡快閃店空間設計模型</li>
+<li>商業空間平面配置設計</li>
+<li>室內照明天花板設計</li>
+<li>空間動線規劃練習</li>
+</ul>
+</section>
+
+
+<section>
+<h2>聯絡方式</h2>
+<p>Email：114055011@live.asia.edu.tw</p>
+</section>
+
+<button onclick="sayHello()">點我聯絡</button>
+
+</div>
+
+
+<script>
+
+function sayHello(){
+    alert("歡迎透過 Email 聯絡我！");
+}
+
+window.onload=function(){
+    let skills=document.querySelectorAll(".skill-level");
+
+    skills.forEach(function(skill){
+        let level=skill.getAttribute("data-level");
+        skill.style.width=level+"%";
+    });
+}
+
+</script>
+
+</body>
+</html>
